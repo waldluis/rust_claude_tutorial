@@ -9,7 +9,63 @@
 - `self`, `&self`, `&mut self` correspond to `&&`-, `const&`- and `&`-qualified methods.
 - `String` / `&str` is like `std::string` / `std::string_view`, without the dangling.
 
-Read: [Book ch. 4](https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html), [ch. 5](https://doc.rust-lang.org/book/ch05-00-structs.html), [ch. 8.2](https://doc.rust-lang.org/book/ch08-02-strings.html)
+## Concepts
+
+### Moves
+Every value has exactly one owner. When the owner goes out of scope, the value is dropped, as with RAII. Passing a value to a function or assigning it hands over ownership:
+
+```rust,compile_fail
+let a = String::from("ore");
+let b = a;          // moved, not copied
+println!("{a}");    // error: borrow of moved value
+```
+
+If you do need a second copy, ask for it with `a.clone()`. Small types such as `u32` or `bool` implement `Copy` and are simply copied.
+
+### Borrowing
+A reference gives access without taking ownership. Either any number of shared `&T` may exist, or a single exclusive `&mut T`:
+
+```rust
+fn total(v: &[u32]) -> u32 { v.iter().sum() }    // reads
+fn add(v: &mut Vec<u32>, n: u32) { v.push(n); }  // changes
+
+let mut v = vec![1, 2];
+add(&mut v, 3);
+assert_eq!(total(&v), 6);
+```
+
+A borrow ends at its last use, not at the end of the block. When the borrow checker complains, it often helps to finish one access before starting the next.
+
+### Borrowing two elements at once
+The compiler does not track indices, so it treats `&mut v[0]` and `&mut v[1]` as two exclusive borrows of the same `v`:
+
+```rust,compile_fail
+let mut v = vec![vec![1], vec![2]];
+let a = &mut v[0];
+let b = &mut v[1];  // error: cannot borrow `v` as mutable more than once
+a.append(b);
+```
+
+The usual way out is to move the data out of the first element, let that borrow end, and then access the second one.
+
+### You cannot move out of a reference
+`let c = v[0];` fails for non-`Copy` types, because it would leave a hole in the vector. Methods such as `pop`, `remove`, `split_off` and `drain` move elements out properly. To look at an element, borrow it: `&v[0]`, `v.first()`, `v.last()`.
+
+### `self`, `&self`, `&mut self`
+Methods state how they use their object. A method taking `self` consumes it, so the object cannot be used afterwards.
+
+## Useful tools
+| Tool | Use |
+|---|---|
+| `Vec::split_off(at)` | cut off the end of a vector as a new one |
+| `Vec::extend`, `Vec::append` | add many elements |
+| `slice::swap(i, j)` | exchange two elements |
+| `last()`, `last_mut()` | borrow the last element, as an `Option` |
+| `iter()` / `iter_mut()` / `into_iter()` | loop by `&T` / `&mut T` / `T` |
+| `split_whitespace()` | split a command into words |
+
+## Further reading
+[Book ch. 4](https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html), [ch. 5](https://doc.rust-lang.org/book/ch05-00-structs.html), [ch. 8.2](https://doc.rust-lang.org/book/ch08-02-strings.html)
 
 ## Exercise
 A ship has bays, numbered from 0. Each bay is a stack of crates. The first input line is `bays <n>`, followed by commands:
