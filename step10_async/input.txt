@@ -1,0 +1,2000 @@
+c17 INCR salt 33
+c20 GET fuel
+c19 INCR gold 67
+c7 INCR gold 38
+c8 GET tin
+c1 GET ore
+c15 GET gas
+c11 INCR salt 50
+c2 GET ice
+c3 SET iron 443
+c12 DEL salt
+c10 SET iron 891
+c5 INCR tin 88
+c9 INCR gold 36
+c13 GET fuel
+c10 INCR ore -44
+c16 GET gold
+c7 INCR ore 21
+c17 INCR fuel 64
+c20 INCR gas 45
+c18 INCR ice 52
+c5 GET gas
+c8 INCR gas 11
+c10 INCR iron 44
+c4 INCR iron 54
+c14 INCR salt 89
+c4 INCR iron 78
+c18 SET gas 644
+c17 INCR ore 8
+c15 INCR ice -4
+c14 INCR ice 89
+c7 GET ore
+c4 INCR fuel 95
+c14 DEL gold
+c15 INCR tin 5
+c16 INCR iron 37
+c9 GET ore
+c14 GET salt
+c12 INCR iron 100
+c16 GET ore
+c15 INCR salt 23
+c15 DEL tin
+c5 GET ore
+c8 INCR gold 18
+c14 INCR gas -20
+c10 INCR gold 64
+c18 GET fuel
+c4 INCR iron -13
+c3 GET fuel
+c15 INCR salt 37
+c20 INCR gold 97
+c17 SET ice 456
+c12 INCR tin 46
+c4 DEL fuel
+c9 INCR gold -49
+c19 INCR salt 37
+c13 INCR ice 52
+c13 GET ore
+c2 INCR gold 68
+c8 INCR salt 87
+c18 INCR salt 45
+c20 GET gas
+c8 GET gold
+c7 SET gas 9
+c17 INCR salt 7
+c11 INCR fuel -13
+c2 INCR ice 39
+c11 INCR fuel -1
+c16 DEL ore
+c19 GET ice
+c18 INCR iron -12
+c4 INCR gas 38
+c12 INCR tin -31
+c14 SET gas 65
+c20 DEL fuel
+c13 GET ore
+c1 SET ore 990
+c1 INCR ore 77
+c19 INCR salt 11
+c17 INCR gold 62
+c8 SET ice 360
+c14 SET tin 578
+c12 GET ore
+c9 INCR tin 15
+c5 INCR tin -13
+c19 INCR salt -14
+c6 GET fuel
+c2 INCR fuel 58
+c3 INCR salt 23
+c9 INCR fuel -1
+c6 SET tin 669
+c11 INCR iron -36
+c4 GET iron
+c20 INCR ice -31
+c12 INCR iron -29
+c6 INCR fuel 12
+c10 GET iron
+c19 GET gold
+c7 INCR ore -11
+c15 GET ice
+c15 GET iron
+c2 INCR gas 3
+c12 INCR tin -46
+c20 INCR salt 38
+c9 INCR iron -20
+c6 GET gas
+c9 INCR ice 33
+c14 INCR ore -24
+c8 INCR tin -43
+c17 GET ice
+c8 INCR ice 43
+c4 INCR tin 23
+c9 INCR gold 90
+c14 INCR gold -29
+c20 INCR ice 45
+c2 INCR gas 3
+c6 INCR tin 76
+c17 INCR tin -46
+c4 INCR tin 11
+c13 GET gold
+c17 INCR salt 81
+c19 GET gold
+c10 INCR gold -33
+c2 INCR tin 39
+c14 INCR gold -45
+c20 INCR gas 93
+c16 INCR gas 86
+c11 DEL fuel
+c15 SET gas 193
+c11 GET fuel
+c10 INCR gold 78
+c20 INCR ore 32
+c1 INCR tin 68
+c10 INCR ore 30
+c17 INCR fuel 23
+c1 INCR gold 58
+c13 INCR fuel 53
+c5 GET ice
+c5 DEL fuel
+c10 INCR tin -45
+c11 DEL salt
+c15 INCR salt 44
+c13 GET ore
+c18 INCR fuel -17
+c18 GET tin
+c14 INCR fuel 6
+c4 INCR tin 25
+c6 GET gold
+c10 INCR ice 11
+c1 INCR iron -38
+c10 DEL tin
+c13 INCR ice -43
+c1 INCR ice 73
+c10 GET gold
+c3 INCR iron 58
+c14 GET gold
+c8 INCR gold -21
+c6 INCR iron -15
+c19 GET salt
+c20 INCR ice 14
+c11 GET iron
+c5 SET tin 509
+c18 SET iron 357
+c17 INCR salt -8
+c1 INCR ice 77
+c13 INCR salt 0
+c1 INCR ice -9
+c19 GET gas
+c6 INCR iron 88
+c19 INCR ore 96
+c19 INCR gas -3
+c2 INCR gold -10
+c17 INCR gold 91
+c20 SET gas 336
+c4 INCR ore 69
+c1 SET fuel 713
+c5 INCR tin 56
+c17 INCR iron 99
+c16 GET ice
+c16 INCR gas 38
+c19 INCR ore 58
+c9 GET ice
+c17 SET ore 711
+c6 INCR salt -1
+c13 GET gas
+c5 INCR ore 35
+c9 SET ore 401
+c13 INCR gas 45
+c3 GET salt
+c20 GET iron
+c16 GET iron
+c12 INCR salt -30
+c14 INCR gold 28
+c4 GET tin
+c10 INCR ore 94
+c7 INCR ore 22
+c20 DEL ore
+c11 INCR tin -26
+c13 GET salt
+c6 INCR salt 49
+c5 INCR iron 47
+c14 INCR iron 45
+c3 INCR salt 3
+c5 INCR gas 39
+c3 GET ice
+c10 GET tin
+c19 GET fuel
+c2 DEL gold
+c20 INCR tin 28
+c2 GET ice
+c7 INCR tin -1
+c20 DEL ore
+c16 SET ice 461
+c7 DEL tin
+c11 INCR fuel -15
+c11 GET tin
+c13 INCR ore 100
+c2 INCR ore 40
+c2 GET salt
+c18 INCR fuel -9
+c17 DEL ice
+c2 GET iron
+c13 SET gold 198
+c20 INCR tin 19
+c9 DEL gas
+c1 INCR iron -33
+c8 INCR fuel 50
+c8 INCR gas 87
+c16 INCR salt 99
+c1 INCR ice -5
+c4 GET ice
+c13 GET gold
+c15 INCR gold 98
+c2 INCR tin -27
+c6 SET gas 951
+c16 GET salt
+c17 GET ice
+c5 GET gold
+c15 INCR iron -43
+c13 INCR tin 33
+c14 INCR gas 38
+c15 INCR ore 86
+c8 INCR gas 58
+c1 GET tin
+c9 INCR tin 29
+c5 GET tin
+c7 INCR iron 73
+c18 INCR iron 17
+c19 INCR gold -33
+c5 INCR gas 8
+c3 INCR salt 63
+c6 GET iron
+c3 INCR ore 27
+c18 GET tin
+c6 INCR gas -33
+c9 SET ore 697
+c15 INCR ore 71
+c2 INCR gas 80
+c19 INCR ore 96
+c10 INCR gold 62
+c2 SET salt 901
+c11 INCR ice 99
+c16 DEL fuel
+c5 INCR salt 61
+c16 INCR gas 40
+c15 INCR iron -16
+c1 INCR fuel -16
+c10 GET iron
+c8 GET ice
+c20 GET gold
+c18 INCR ore 97
+c5 SET gold 197
+c16 SET tin 23
+c16 INCR gold 27
+c10 INCR gold 89
+c20 INCR gold -1
+c5 INCR ore 87
+c6 INCR gas 70
+c20 INCR ore -29
+c10 GET tin
+c19 INCR tin -2
+c16 GET gas
+c5 INCR gold -32
+c7 SET gas 659
+c11 GET gold
+c8 INCR ice 84
+c9 INCR gold 32
+c5 SET salt 277
+c7 SET gold 551
+c3 GET fuel
+c8 INCR iron 4
+c8 INCR gold -37
+c7 INCR ice -24
+c8 SET ore 771
+c15 SET iron 582
+c6 GET iron
+c11 INCR ore 37
+c16 INCR iron -13
+c2 SET iron 631
+c7 INCR salt 20
+c12 DEL salt
+c10 INCR fuel 12
+c19 GET tin
+c9 INCR iron 25
+c1 INCR gold -46
+c5 INCR fuel 7
+c5 INCR gold 68
+c13 SET gas 402
+c18 INCR ice 4
+c11 INCR iron -25
+c19 GET ore
+c13 INCR salt 15
+c2 INCR salt 41
+c7 SET gold 57
+c17 INCR iron -50
+c17 INCR ore 90
+c7 GET ice
+c2 DEL gas
+c11 INCR tin 97
+c16 INCR iron 37
+c6 INCR fuel 90
+c19 GET gas
+c6 GET salt
+c8 GET iron
+c14 SET fuel 552
+c4 GET fuel
+c12 INCR tin 80
+c11 INCR iron -19
+c11 INCR fuel 74
+c15 INCR ice 77
+c11 GET ice
+c11 INCR gas 57
+c12 INCR fuel 6
+c6 DEL fuel
+c9 GET ice
+c6 GET iron
+c16 INCR fuel 83
+c13 GET iron
+c14 DEL ice
+c5 INCR ore -1
+c5 INCR ore 71
+c14 INCR gold 1
+c15 SET iron 94
+c16 INCR fuel 94
+c17 INCR salt -11
+c16 GET salt
+c17 SET salt 757
+c17 INCR salt 10
+c12 INCR fuel 74
+c16 GET fuel
+c17 DEL ice
+c17 DEL gold
+c12 INCR gas 77
+c12 INCR ice -30
+c14 GET gold
+c7 GET ore
+c4 INCR iron -18
+c7 INCR gas -7
+c4 GET iron
+c17 GET ice
+c13 INCR ore -33
+c18 GET ore
+c7 INCR ore 37
+c8 INCR iron 49
+c5 INCR fuel -41
+c17 SET tin 76
+c20 INCR iron 5
+c3 INCR fuel 52
+c4 INCR salt 36
+c17 INCR gold 35
+c1 INCR gold -30
+c1 INCR ore -23
+c17 INCR ice -6
+c18 INCR tin 77
+c7 INCR iron 36
+c3 INCR iron -20
+c11 INCR ore 66
+c10 GET fuel
+c2 GET gas
+c9 INCR tin 54
+c15 INCR ore 41
+c14 INCR iron 63
+c13 INCR gold 31
+c3 INCR tin 5
+c19 INCR iron -32
+c15 INCR ice 40
+c2 INCR ice -11
+c13 GET ore
+c8 GET fuel
+c16 GET tin
+c1 GET tin
+c4 GET gas
+c20 GET iron
+c16 DEL ice
+c8 INCR gold -38
+c6 INCR gold 1
+c8 DEL ice
+c2 INCR ore 5
+c10 GET fuel
+c18 INCR iron -31
+c1 GET gas
+c6 GET gas
+c12 INCR tin 2
+c8 INCR fuel -18
+c18 GET gold
+c3 INCR gas 20
+c20 GET ore
+c11 INCR salt 70
+c2 INCR gold 51
+c15 SET tin 750
+c8 INCR tin 96
+c3 GET fuel
+c10 GET salt
+c6 INCR tin 68
+c6 DEL gas
+c1 INCR tin 81
+c3 INCR salt 51
+c18 SET ore 872
+c12 INCR fuel 14
+c6 GET fuel
+c8 SET gold 404
+c5 INCR fuel -49
+c11 SET gas 137
+c16 INCR ore 99
+c9 INCR salt 53
+c20 INCR salt 7
+c1 GET ore
+c16 DEL ore
+c2 GET fuel
+c8 GET gas
+c3 INCR ice -48
+c14 GET gold
+c20 INCR salt -30
+c11 INCR tin 88
+c1 INCR gold -41
+c11 DEL ore
+c6 INCR gas 7
+c11 GET gold
+c17 GET ore
+c6 INCR gas 69
+c3 INCR tin -20
+c8 GET gas
+c17 INCR salt -19
+c13 INCR ice 76
+c12 INCR gold 33
+c16 INCR ore -49
+c5 INCR fuel 77
+c9 INCR fuel 18
+c11 SET gold 27
+c20 GET iron
+c10 DEL fuel
+c19 INCR salt 28
+c17 GET salt
+c11 INCR salt 52
+c16 INCR ice 60
+c8 INCR fuel 13
+c3 INCR iron -3
+c1 INCR ice -9
+c6 GET salt
+c12 INCR ice -38
+c1 SET gas 251
+c8 GET tin
+c13 DEL gas
+c11 INCR ore 93
+c3 SET ore 153
+c8 INCR ore 88
+c2 INCR tin -37
+c10 INCR gold -50
+c11 INCR gold 76
+c1 INCR gas -46
+c18 INCR fuel 45
+c1 INCR fuel -19
+c5 INCR salt 77
+c11 INCR tin -11
+c13 INCR salt 89
+c6 INCR salt 55
+c18 INCR iron 78
+c14 INCR ore 65
+c13 INCR salt -38
+c18 INCR salt 13
+c18 SET ice 200
+c14 DEL gold
+c11 GET salt
+c9 GET ice
+c5 INCR salt 6
+c12 INCR gas -17
+c6 INCR ore -45
+c8 INCR gas 24
+c12 INCR tin -45
+c17 GET ore
+c11 INCR gold 57
+c12 INCR salt 27
+c7 SET ice 113
+c6 GET salt
+c1 GET gold
+c18 INCR gas 51
+c10 INCR ore -29
+c16 SET gold 690
+c20 GET fuel
+c14 SET fuel 465
+c18 GET salt
+c12 INCR ice 29
+c15 INCR iron -32
+c13 INCR salt 75
+c18 INCR ice 42
+c11 INCR iron -2
+c15 SET fuel 353
+c18 GET gold
+c5 INCR salt -28
+c2 INCR gas -29
+c19 GET salt
+c20 GET gas
+c17 INCR salt -25
+c18 INCR ore -2
+c20 INCR iron 95
+c17 GET tin
+c17 INCR gas 3
+c16 GET iron
+c19 INCR tin 82
+c17 GET tin
+c18 GET tin
+c5 GET gold
+c15 SET gold 427
+c9 INCR gold 99
+c6 INCR tin 54
+c5 INCR salt 0
+c8 GET ice
+c3 INCR salt 6
+c16 GET ice
+c10 INCR ore -14
+c1 INCR tin -28
+c18 GET gold
+c14 GET gold
+c5 SET iron 868
+c19 INCR gold 51
+c6 INCR ice 28
+c20 INCR fuel 43
+c8 GET iron
+c17 SET salt 775
+c10 GET salt
+c4 INCR iron 12
+c16 GET salt
+c10 GET gas
+c17 INCR fuel 28
+c3 INCR tin 99
+c11 INCR gas 58
+c5 SET iron 233
+c14 GET iron
+c18 INCR tin -16
+c6 SET iron 804
+c6 INCR fuel 90
+c19 SET iron 625
+c20 GET ore
+c4 INCR ore 4
+c3 INCR ice 20
+c18 INCR ice -21
+c6 INCR iron 45
+c5 GET tin
+c2 INCR ore -12
+c6 GET iron
+c4 GET tin
+c10 GET tin
+c12 INCR iron 15
+c17 GET gas
+c11 INCR tin 23
+c13 INCR tin 95
+c15 INCR fuel -13
+c4 SET iron 577
+c2 INCR gas 39
+c16 INCR ore 46
+c20 GET iron
+c2 GET gold
+c19 GET ore
+c18 INCR iron -50
+c2 INCR iron 98
+c1 INCR ice 72
+c5 DEL tin
+c16 GET salt
+c19 DEL fuel
+c4 INCR salt -29
+c20 INCR iron -30
+c1 INCR iron -10
+c8 GET gas
+c3 GET salt
+c10 SET gold 867
+c12 INCR tin 54
+c11 INCR iron 36
+c15 INCR gas -17
+c7 INCR ice 59
+c15 INCR ore 20
+c7 INCR tin 51
+c9 DEL iron
+c18 INCR iron -43
+c10 INCR gold 93
+c1 INCR tin 78
+c14 INCR tin -8
+c5 SET ore 705
+c9 INCR gas 35
+c19 GET gold
+c20 INCR ice -14
+c10 INCR gas 21
+c9 INCR tin 50
+c14 INCR iron -9
+c7 GET gas
+c2 GET ice
+c11 INCR iron 26
+c7 INCR tin 95
+c12 GET iron
+c19 INCR iron 21
+c10 INCR fuel 24
+c5 INCR salt 19
+c18 DEL iron
+c4 SET tin 945
+c16 INCR tin 49
+c14 INCR ice -23
+c18 INCR salt -12
+c11 INCR tin 2
+c17 INCR salt 20
+c13 INCR tin 29
+c9 INCR gas 2
+c19 GET salt
+c4 INCR gas -15
+c20 INCR gas 45
+c4 INCR ore 38
+c6 INCR salt -33
+c7 INCR fuel 10
+c14 INCR fuel 60
+c7 INCR ice 17
+c16 INCR gold 67
+c13 INCR salt -28
+c5 GET salt
+c18 INCR gas 61
+c2 INCR tin -4
+c4 GET ice
+c17 INCR fuel 66
+c12 INCR gold 54
+c20 GET iron
+c3 INCR tin 51
+c17 SET gas 868
+c16 INCR iron 72
+c14 INCR salt 97
+c7 INCR iron 67
+c13 INCR iron -46
+c4 SET gold 573
+c5 INCR ore -16
+c11 INCR gas 63
+c2 INCR gold 64
+c17 GET tin
+c8 INCR fuel 49
+c14 SET tin 943
+c16 SET gas 960
+c14 GET tin
+c1 SET ice 366
+c18 INCR ice -16
+c13 SET gold 844
+c11 DEL fuel
+c2 INCR tin 63
+c3 INCR iron -41
+c20 GET fuel
+c18 GET iron
+c13 INCR gas -45
+c14 DEL gold
+c5 INCR salt 15
+c9 INCR ice 61
+c2 INCR ore -19
+c14 SET salt 60
+c10 GET tin
+c19 INCR tin 67
+c5 INCR gold 100
+c3 INCR fuel 35
+c16 INCR salt 75
+c15 INCR tin 26
+c7 INCR fuel -29
+c19 INCR gold 32
+c11 INCR gas 44
+c15 INCR ore 26
+c7 INCR gas 32
+c20 INCR ore 18
+c19 GET salt
+c15 INCR tin 52
+c9 INCR gas 27
+c20 GET gold
+c1 INCR salt 4
+c18 INCR gold 53
+c10 INCR salt 17
+c1 INCR ice 12
+c16 SET salt 827
+c12 SET gold 709
+c18 GET gas
+c4 GET iron
+c13 INCR ice 54
+c20 GET ice
+c15 INCR ore 84
+c4 INCR iron 45
+c15 GET salt
+c11 INCR gold 84
+c20 INCR tin 58
+c12 INCR fuel 0
+c2 INCR gold 40
+c10 GET iron
+c17 SET ore 175
+c15 INCR iron 46
+c2 INCR fuel -18
+c18 INCR salt 87
+c5 INCR tin 68
+c9 INCR tin 39
+c14 INCR ore -7
+c4 INCR iron 24
+c6 INCR tin -23
+c2 INCR iron 100
+c1 INCR gold 13
+c19 INCR ore -8
+c14 GET ice
+c12 SET tin 449
+c15 INCR salt 5
+c13 SET gold 962
+c15 INCR gas 10
+c11 INCR gas 21
+c5 INCR ice 90
+c1 INCR iron 21
+c15 INCR iron 65
+c16 INCR gas -16
+c16 GET gas
+c5 SET ice 66
+c4 INCR iron -26
+c5 GET gas
+c15 INCR gas 77
+c15 DEL tin
+c20 INCR gas -9
+c10 INCR iron -49
+c1 GET ice
+c7 GET salt
+c8 INCR tin 41
+c2 INCR fuel -31
+c10 INCR tin -39
+c8 GET salt
+c8 INCR ice 75
+c8 INCR ice 28
+c2 GET fuel
+c7 INCR fuel 52
+c10 GET ore
+c20 INCR fuel 56
+c1 GET iron
+c16 INCR ice 98
+c17 INCR fuel 17
+c19 INCR tin -43
+c5 INCR gold -42
+c19 SET gas 448
+c16 INCR ore -1
+c1 INCR ice -24
+c2 INCR iron 56
+c16 DEL salt
+c16 INCR tin 22
+c13 INCR gas -46
+c12 INCR gas -17
+c20 GET salt
+c18 INCR tin 31
+c9 INCR ore 56
+c6 GET tin
+c15 INCR iron 83
+c19 INCR gas -19
+c16 DEL gold
+c14 SET gold 162
+c8 INCR gold 78
+c7 INCR ore 60
+c10 GET fuel
+c6 INCR ore 38
+c18 INCR gas -3
+c20 INCR ore -40
+c12 INCR salt -22
+c11 INCR ice 73
+c19 INCR fuel 21
+c5 INCR gold -12
+c7 INCR ice 54
+c18 INCR iron 8
+c2 INCR salt -29
+c7 GET iron
+c19 GET ore
+c12 INCR ore 51
+c4 INCR ore -45
+c16 INCR ore 58
+c8 GET gold
+c8 GET gold
+c15 INCR tin 56
+c12 INCR iron 65
+c2 INCR ore 43
+c7 DEL gold
+c13 GET gas
+c2 INCR tin 36
+c7 GET gas
+c18 INCR gas 47
+c12 SET fuel 142
+c8 INCR ore 41
+c12 SET gold 246
+c2 SET fuel 663
+c1 GET salt
+c15 SET gold 878
+c17 GET tin
+c2 INCR fuel 43
+c14 INCR gas 72
+c16 INCR gold -25
+c8 DEL fuel
+c4 INCR tin 85
+c16 GET salt
+c19 GET salt
+c19 GET iron
+c15 INCR salt 19
+c13 DEL iron
+c8 SET salt 658
+c13 SET ore 853
+c17 INCR gold 10
+c18 GET ice
+c7 INCR tin 49
+c11 GET tin
+c5 INCR gas -27
+c6 INCR fuel -50
+c18 DEL gas
+c19 INCR tin 29
+c6 SET salt 26
+c4 INCR ore 20
+c5 INCR ore -34
+c2 INCR iron 13
+c7 GET salt
+c6 INCR ore -35
+c16 GET fuel
+c9 INCR gas 49
+c7 INCR gas 40
+c15 INCR fuel 68
+c4 INCR gas 58
+c18 INCR ore 9
+c7 INCR ice -28
+c15 INCR tin 13
+c4 INCR salt 8
+c5 INCR tin 76
+c8 SET gold 813
+c16 GET iron
+c17 DEL gas
+c10 INCR salt -44
+c8 INCR tin -42
+c20 GET tin
+c12 INCR ore 66
+c16 INCR ore -2
+c15 GET tin
+c13 INCR tin 41
+c18 INCR ice -25
+c2 GET salt
+c4 SET salt 716
+c13 INCR salt -30
+c13 GET ice
+c4 INCR ore 34
+c15 INCR tin 58
+c1 GET ore
+c15 SET gold 850
+c10 INCR ice -14
+c17 GET fuel
+c16 GET gold
+c3 DEL ore
+c8 INCR ice -27
+c2 INCR gold 44
+c6 DEL gold
+c9 INCR gas 0
+c19 INCR ice 53
+c15 SET fuel 655
+c13 INCR salt 97
+c6 INCR iron -19
+c13 SET salt 225
+c11 INCR iron -7
+c17 INCR ice -46
+c17 INCR fuel 7
+c14 GET iron
+c4 INCR ice -34
+c3 INCR gas -44
+c5 INCR tin 30
+c6 GET tin
+c17 INCR tin -17
+c9 INCR gold 51
+c15 INCR iron -13
+c3 INCR ice 75
+c15 INCR ore 57
+c6 GET gold
+c6 INCR gas 39
+c4 SET fuel 509
+c3 GET tin
+c19 INCR salt 15
+c8 INCR iron 5
+c14 GET gold
+c15 GET gold
+c17 GET tin
+c19 INCR gas -32
+c3 GET ice
+c15 INCR salt 8
+c15 SET iron 923
+c18 INCR ice -25
+c13 INCR ore 34
+c18 INCR gold 44
+c15 GET salt
+c16 INCR ore 52
+c11 GET gas
+c2 SET iron 306
+c9 GET gold
+c1 GET fuel
+c10 INCR ore 91
+c20 INCR ice -28
+c4 INCR gas -25
+c17 INCR ice -19
+c9 DEL ice
+c11 INCR iron 54
+c10 GET gold
+c1 GET fuel
+c14 INCR gold -19
+c8 GET gold
+c18 INCR gold 15
+c1 GET ice
+c5 INCR ice 13
+c12 INCR fuel 96
+c16 INCR salt 19
+c9 INCR iron 25
+c19 INCR ore -8
+c10 INCR iron 38
+c20 INCR ice 40
+c11 INCR gold -37
+c7 SET tin 325
+c17 SET fuel 608
+c12 INCR ore 89
+c2 INCR iron 15
+c8 INCR gold -34
+c16 INCR ore 52
+c20 INCR iron -9
+c14 INCR ice -1
+c4 GET iron
+c7 INCR ore 98
+c13 INCR gold 31
+c15 INCR ore -39
+c9 INCR gas -13
+c12 SET ice 136
+c8 DEL fuel
+c5 GET salt
+c7 DEL iron
+c13 INCR salt -42
+c2 SET ore 941
+c17 INCR fuel 98
+c1 INCR ore 80
+c4 INCR tin -11
+c17 GET gold
+c14 INCR ice -19
+c14 INCR gas 82
+c14 GET iron
+c14 INCR ore 7
+c15 INCR gold 28
+c11 GET iron
+c19 INCR gas 85
+c20 INCR fuel 83
+c18 GET gas
+c9 DEL fuel
+c18 GET ore
+c5 INCR salt 57
+c3 GET tin
+c2 INCR gold 22
+c8 INCR gold 11
+c10 SET ice 431
+c5 SET salt 883
+c4 GET tin
+c15 SET ice 365
+c9 GET ice
+c1 SET gold 905
+c10 GET tin
+c16 GET ore
+c17 GET iron
+c19 GET ice
+c6 INCR ice 100
+c18 INCR gold -35
+c11 GET gas
+c8 SET salt 94
+c20 GET gas
+c18 DEL salt
+c6 INCR fuel 11
+c12 DEL gas
+c8 SET gold 125
+c7 INCR salt -37
+c14 INCR gas 81
+c8 GET fuel
+c7 DEL gold
+c20 SET fuel 641
+c12 INCR tin 83
+c7 INCR iron -6
+c19 GET salt
+c3 INCR gold 38
+c17 INCR fuel -14
+c2 INCR tin -29
+c15 GET tin
+c18 INCR gas 2
+c6 INCR ice -40
+c8 INCR ore -41
+c2 SET ice 23
+c9 INCR iron 21
+c11 INCR iron 63
+c19 INCR tin 73
+c8 INCR fuel 19
+c19 GET gold
+c9 INCR ice -27
+c2 INCR gas 25
+c10 DEL iron
+c16 INCR ore 32
+c5 INCR salt 64
+c20 GET fuel
+c4 INCR iron -39
+c5 INCR salt 26
+c19 DEL salt
+c19 INCR salt 29
+c3 INCR tin 88
+c19 INCR ore 13
+c9 INCR gold 39
+c12 INCR fuel -31
+c3 INCR gas 19
+c4 INCR tin 84
+c15 GET fuel
+c11 DEL ice
+c1 INCR tin 76
+c9 INCR ice 47
+c10 INCR ore 40
+c8 SET salt 102
+c15 INCR gas 96
+c5 INCR tin 6
+c19 INCR gold 13
+c14 SET ore 428
+c19 INCR gold 46
+c15 INCR iron -23
+c2 INCR gold 19
+c10 INCR salt 6
+c20 INCR iron 57
+c12 INCR fuel -24
+c11 INCR ore -50
+c2 INCR tin 34
+c8 INCR ore 42
+c16 INCR gas -3
+c2 INCR gold 48
+c7 INCR ore 8
+c13 DEL ore
+c11 GET fuel
+c5 INCR gold 13
+c3 DEL ice
+c19 GET fuel
+c14 SET gold 858
+c6 INCR fuel -2
+c20 INCR ore -23
+c16 SET ore 937
+c2 INCR tin 62
+c2 INCR ore 47
+c10 INCR fuel -25
+c13 INCR iron 73
+c13 INCR gas 66
+c2 INCR gas 11
+c10 GET ore
+c3 INCR ice -24
+c12 INCR iron 90
+c11 GET salt
+c3 INCR ice 91
+c6 INCR gas -9
+c14 GET ore
+c16 INCR tin -9
+c7 INCR fuel 18
+c14 INCR ore -33
+c5 INCR salt -26
+c3 INCR iron 26
+c13 DEL fuel
+c11 SET tin 527
+c1 GET fuel
+c5 GET gas
+c15 INCR ice -43
+c17 INCR gold -13
+c19 GET iron
+c18 SET iron 55
+c15 GET gold
+c18 INCR gas -33
+c19 INCR salt -49
+c16 GET salt
+c13 INCR tin -14
+c13 GET fuel
+c12 GET gas
+c14 GET salt
+c19 INCR salt 67
+c2 GET gas
+c10 GET tin
+c12 GET gas
+c16 INCR fuel 92
+c17 GET ore
+c3 GET gas
+c19 INCR ore -17
+c14 INCR gas 25
+c16 GET tin
+c10 INCR gas 38
+c11 INCR ore -9
+c16 INCR gold -38
+c11 INCR fuel 6
+c15 INCR tin 25
+c20 GET iron
+c11 INCR ice 66
+c15 GET gold
+c2 INCR gold 23
+c18 INCR salt 26
+c1 INCR ice 79
+c11 INCR ice 5
+c4 INCR ore 55
+c12 INCR tin -8
+c9 INCR ice -4
+c10 INCR iron -39
+c7 GET gas
+c20 GET ice
+c11 GET ice
+c17 GET fuel
+c14 INCR ore 70
+c1 INCR ice 49
+c20 SET salt 320
+c4 GET tin
+c19 INCR gold -26
+c13 INCR gas 36
+c4 INCR ice -10
+c3 INCR salt -9
+c1 INCR tin 58
+c19 GET tin
+c5 INCR gas 82
+c14 INCR fuel -30
+c18 INCR gas 56
+c15 INCR ore 52
+c12 GET iron
+c1 GET iron
+c3 INCR gas -17
+c10 INCR gas 51
+c8 GET gas
+c20 INCR tin 10
+c3 INCR gas 96
+c15 INCR iron 1
+c16 GET gold
+c3 INCR ore -30
+c6 INCR fuel 39
+c1 GET iron
+c13 INCR gas 16
+c17 INCR salt -44
+c9 GET fuel
+c20 GET tin
+c16 GET fuel
+c3 INCR salt -13
+c10 INCR salt 58
+c11 INCR tin -29
+c10 INCR salt -10
+c5 GET gas
+c12 INCR ice 38
+c8 INCR ore 93
+c9 INCR gas 29
+c7 GET gas
+c4 GET fuel
+c19 DEL ore
+c6 INCR iron 95
+c6 GET salt
+c16 INCR gold 79
+c19 INCR gold 34
+c6 INCR iron 5
+c5 INCR iron -6
+c1 GET ice
+c7 GET iron
+c7 GET ice
+c5 INCR fuel -24
+c12 GET salt
+c8 INCR fuel 38
+c7 GET gas
+c20 INCR salt 81
+c8 GET tin
+c6 INCR fuel 7
+c17 INCR fuel 34
+c10 INCR gold 48
+c4 INCR tin -2
+c9 SET gold 445
+c4 INCR salt 23
+c5 INCR tin 10
+c11 INCR iron 2
+c1 GET iron
+c16 GET gold
+c1 GET iron
+c13 INCR fuel 96
+c10 INCR iron 7
+c3 INCR ice -37
+c2 INCR ice -30
+c16 INCR ore 70
+c7 GET gold
+c7 INCR gas -10
+c15 INCR ore 19
+c19 DEL salt
+c15 INCR iron 10
+c17 GET ice
+c20 INCR gold 1
+c7 INCR gold 71
+c4 INCR tin 4
+c5 GET gas
+c7 GET gas
+c3 INCR gold 50
+c17 INCR gold 78
+c18 INCR iron 95
+c10 GET fuel
+c18 INCR tin 76
+c7 INCR fuel 19
+c6 GET gas
+c14 INCR fuel -39
+c11 INCR ore 23
+c5 INCR gas 39
+c16 INCR salt 45
+c5 GET ice
+c11 INCR fuel -17
+c15 INCR iron -5
+c1 SET ore 197
+c11 GET gold
+c12 INCR gold 23
+c10 GET salt
+c17 INCR gold 72
+c12 GET ice
+c16 GET fuel
+c6 INCR ore 68
+c9 INCR iron 47
+c13 INCR tin 62
+c15 INCR gold 0
+c7 GET iron
+c1 INCR salt 92
+c14 INCR fuel 43
+c8 INCR tin 9
+c15 INCR ice 74
+c20 GET gold
+c1 INCR gas -34
+c1 INCR fuel 3
+c9 INCR gold 50
+c16 INCR gas -6
+c15 DEL gold
+c1 INCR salt 7
+c12 INCR gold -6
+c13 SET tin 886
+c4 INCR tin -50
+c13 INCR ore -31
+c1 GET ore
+c10 INCR gold 90
+c19 INCR ore -7
+c2 SET gas 931
+c8 GET gold
+c16 SET ice 982
+c14 INCR ice -43
+c5 INCR iron 86
+c16 INCR iron 42
+c8 GET ore
+c3 INCR fuel -46
+c19 INCR ice 45
+c10 GET gas
+c6 INCR gas 20
+c17 INCR ore 100
+c6 INCR gas 37
+c19 INCR gas -18
+c2 INCR gold 50
+c18 INCR iron 12
+c6 INCR gas -7
+c4 INCR gas 4
+c13 INCR iron -35
+c10 GET iron
+c18 INCR fuel 37
+c13 INCR iron 91
+c8 GET ore
+c3 INCR salt -20
+c16 DEL iron
+c8 INCR gold 19
+c12 DEL tin
+c4 INCR ore 70
+c10 GET fuel
+c18 INCR salt 35
+c4 GET ice
+c17 INCR iron 7
+c8 INCR ore 6
+c7 INCR tin 93
+c7 INCR ore 31
+c14 GET fuel
+c13 SET ice 986
+c3 INCR gas 27
+c5 GET ice
+c13 INCR iron 3
+c12 INCR gas 30
+c7 GET salt
+c6 SET tin 351
+c20 INCR gold -1
+c8 INCR tin 27
+c17 GET iron
+c20 INCR iron 33
+c19 GET gas
+c8 INCR ice 0
+c5 INCR ice 40
+c3 GET fuel
+c6 GET tin
+c15 INCR ice 60
+c6 INCR gold -9
+c6 INCR ice -14
+c13 GET tin
+c2 SET fuel 894
+c3 DEL ice
+c17 DEL iron
+c18 INCR ice 99
+c7 INCR fuel 3
+c4 GET ice
+c13 SET tin 785
+c16 GET ice
+c6 SET ice 603
+c7 INCR gas 24
+c15 INCR fuel -37
+c10 INCR ice 60
+c15 INCR gold 86
+c2 DEL fuel
+c1 INCR ice 88
+c19 GET iron
+c10 INCR ice 29
+c17 INCR salt 93
+c10 SET fuel 711
+c10 GET ore
+c2 GET ore
+c15 GET salt
+c6 INCR fuel -7
+c6 INCR iron 89
+c10 GET tin
+c14 INCR gold -32
+c4 SET tin 194
+c12 GET gold
+c19 INCR ice -22
+c1 INCR salt 92
+c15 SET iron 183
+c1 INCR salt -37
+c1 SET tin 289
+c7 INCR salt 76
+c18 INCR ore 6
+c8 DEL gas
+c2 SET salt 716
+c11 INCR gold 29
+c1 INCR gas 67
+c1 INCR salt 22
+c8 SET iron 362
+c3 INCR gas 45
+c19 INCR salt 23
+c6 INCR ore 19
+c4 INCR gold 85
+c1 INCR iron -50
+c7 GET gas
+c4 INCR ice 56
+c10 DEL iron
+c5 DEL ice
+c15 INCR fuel -5
+c11 GET ore
+c11 INCR gold 8
+c11 INCR gold -49
+c19 INCR iron -41
+c14 GET gold
+c7 INCR fuel 100
+c18 INCR salt -31
+c4 GET ice
+c6 GET tin
+c10 GET salt
+c10 DEL ore
+c7 INCR ice 23
+c18 INCR salt 90
+c18 GET gold
+c6 INCR tin 26
+c6 INCR ice 33
+c4 GET gold
+c10 INCR tin 90
+c14 INCR ice 54
+c10 INCR gas -17
+c12 INCR ice 84
+c16 INCR salt 52
+c15 INCR iron 91
+c11 GET fuel
+c2 GET tin
+c7 GET fuel
+c17 SET ore 174
+c11 INCR iron 24
+c5 DEL ice
+c17 GET salt
+c19 GET gas
+c6 INCR fuel 55
+c10 GET fuel
+c14 GET gold
+c4 GET fuel
+c7 SET iron 428
+c5 INCR gold 1
+c17 INCR gold 91
+c6 GET gold
+c11 INCR gold -35
+c9 INCR ice -32
+c10 GET ice
+c11 SET tin 447
+c10 DEL ice
+c10 GET iron
+c9 INCR tin 66
+c8 GET iron
+c1 DEL ice
+c8 INCR fuel 87
+c7 INCR gold 37
+c7 INCR gold 85
+c9 INCR fuel -16
+c4 GET fuel
+c6 INCR gas 17
+c18 INCR ice 79
+c2 INCR salt -23
+c12 GET gold
+c3 INCR ice 82
+c16 INCR gas -24
+c1 INCR fuel -23
+c20 INCR fuel -17
+c2 INCR gold -24
+c7 INCR iron 62
+c9 INCR ore -40
+c16 INCR tin -30
+c1 GET salt
+c5 DEL salt
+c4 GET gas
+c15 INCR gas 36
+c8 SET salt 385
+c8 GET ore
+c7 INCR ice 98
+c10 GET gold
+c2 INCR ore 93
+c18 INCR tin 16
+c11 INCR gold -33
+c17 GET ice
+c18 GET gold
+c6 INCR salt 80
+c20 DEL gold
+c10 INCR fuel 99
+c17 INCR gold 37
+c19 GET ore
+c3 INCR fuel 63
+c10 INCR salt -10
+c18 GET gas
+c17 INCR tin 29
+c12 SET fuel 523
+c18 INCR tin 35
+c13 INCR ice 22
+c1 DEL ore
+c15 GET ice
+c4 INCR gold -29
+c13 GET ice
+c10 INCR gas 35
+c19 GET iron
+c9 SET ice 721
+c20 SET tin 994
+c2 INCR gas 26
+c12 INCR gold 50
+c10 INCR iron 96
+c10 INCR ice 36
+c10 INCR gold 17
+c16 DEL fuel
+c19 INCR salt 36
+c6 INCR gold 68
+c5 INCR ore -8
+c15 INCR ore 8
+c17 INCR ice 1
+c4 GET tin
+c19 GET gas
+c6 INCR gold 47
+c9 INCR tin -15
+c18 INCR tin 82
+c8 INCR ice 8
+c20 SET gold 56
+c11 INCR ore 35
+c12 GET salt
+c6 INCR ore 50
+c12 INCR iron -49
+c4 INCR tin 38
+c6 INCR gas -42
+c7 INCR ore 43
+c18 DEL ice
+c17 INCR gold -16
+c20 INCR salt -17
+c17 GET ice
+c13 SET salt 509
+c4 INCR ice 26
+c20 GET gold
+c1 SET ice 944
+c19 GET iron
+c7 INCR ore -21
+c12 INCR ore -9
+c18 SET tin 755
+c18 INCR gold 46
+c12 INCR gold 24
+c4 INCR salt 61
+c9 INCR gold -22
+c3 GET fuel
+c19 INCR gas 36
+c4 INCR ore 51
+c8 INCR fuel 79
+c2 INCR fuel -2
+c4 INCR fuel 55
+c4 SET ore 93
+c16 GET salt
+c20 SET salt 398
+c7 INCR salt -8
+c10 GET ore
+c19 SET gold 691
+c16 GET tin
+c6 SET fuel 38
+c19 INCR fuel 36
+c10 INCR tin 36
+c8 INCR fuel 56
+c3 GET tin
+c8 INCR salt -26
+c1 INCR salt 8
+c20 INCR iron 41
+c8 INCR salt 40
+c11 INCR tin -1
+c4 GET gas
+c12 INCR gold -22
+c18 INCR tin 34
+c13 GET gas
+c10 INCR fuel 46
+c7 INCR gas 80
+c3 SET tin 553
+c8 INCR gold -49
+c18 GET gas
+c5 INCR ore 2
+c17 INCR iron 90
+c18 INCR iron 86
+c6 INCR ore 96
+c3 GET fuel
+c20 INCR salt 10
+c10 INCR ore 63
+c1 INCR ice 63
+c7 INCR iron 39
+c20 INCR gas 6
+c9 INCR fuel 23
+c6 GET ore
+c9 DEL iron
+c11 INCR fuel 38
+c11 GET fuel
+c10 GET tin
+c17 GET ice
+c4 GET iron
+c9 INCR gold 83
+c5 INCR salt 55
+c13 INCR salt -26
+c3 INCR gas 51
+c18 GET gold
+c8 GET gas
+c10 INCR salt -7
+c11 INCR ore -1
+c1 INCR salt 22
+c20 INCR salt 30
+c5 INCR tin 21
+c20 INCR salt -25
+c19 GET ore
+c19 INCR tin 1
+c8 SET salt 949
+c2 SET gas 677
+c13 INCR iron -25
+c18 GET iron
+c9 DEL iron
+c16 INCR ore 11
+c10 INCR fuel 61
+c8 INCR gold -48
+c13 SET iron 42
+c10 INCR ore -29
+c7 INCR gold -41
+c16 INCR gold 53
+c18 GET iron
+c18 INCR tin 33
+c7 INCR salt 24
+c2 GET gas
+c2 GET iron
+c8 GET tin
+c16 INCR fuel 8
+c12 GET fuel
+c15 GET tin
+c1 INCR salt 74
+c17 GET gas
+c6 INCR ore 96
+c8 GET gold
+c3 INCR iron 22
+c6 GET ore
+c13 INCR ice 6
+c13 INCR ore -33
+c9 INCR fuel 31
+c17 SET tin 976
+c12 GET salt
+c14 INCR iron 94
+c10 INCR salt 79
+c17 GET ice
+c5 INCR salt -32
+c1 SET ice 771
+c1 INCR fuel 53
+c12 INCR ice 36
+c11 INCR ore -23
+c10 INCR tin 47
+c13 INCR salt 25
+c1 GET fuel
+c6 INCR fuel -45
+c4 INCR tin 98
+c12 INCR tin 83
+c4 SET tin 174
+c19 INCR tin 35
+c1 INCR iron -10
+c1 INCR salt -22
+c11 INCR ice 43
+c15 GET gold
+c20 INCR fuel -20
+c10 INCR ice 21
+c19 INCR salt 92
+c17 INCR iron -50
+c7 INCR fuel -41
+c4 INCR tin 99
+c17 INCR ice -4
+c17 INCR fuel 99
+c14 INCR ice 11
+c11 INCR iron 4
+c16 SET ice 392
+c4 INCR iron -35
+c12 GET fuel
+c18 GET gas
+c14 INCR ore 3
+c4 INCR ice 12
+c18 SET salt 677
+c1 INCR gold -50
+c18 GET gas
+c11 SET ore 554
+c4 SET fuel 346
+c19 INCR iron 78
+c1 INCR gas 97
+c14 GET ice
+c10 INCR ice 53
+c14 INCR tin 44
+c11 INCR salt -28
+c14 INCR ore -5
+c9 INCR gas -5
+c12 INCR salt 21
+c8 GET iron
+c10 INCR fuel 29
+c17 INCR ice 62
+c7 GET gold
+c19 SET gas 610
+c8 INCR fuel 52
+c16 SET salt 813
+c16 INCR gold 17
+c7 INCR salt 62
+c18 INCR gas -19
+c1 INCR iron 19
+c18 INCR ice 1
+c18 SET salt 965
+c8 INCR ore 57
+c2 INCR gas 33
+c9 GET ice
+c9 INCR gas 86
+c20 INCR gas 9
+c5 INCR gold 42
+c4 INCR ice -23
+c13 INCR tin 31
+c7 INCR gold -32
+c12 GET gas
+c7 INCR iron 18
+c3 INCR tin -13
+c1 INCR fuel 33
+c18 INCR salt 85
+c16 INCR ore 23
+c15 INCR ice 16
+c4 GET iron
+c20 INCR iron -32
+c17 SET tin 412
+c17 INCR gas 39
+c11 INCR ore -39
+c16 DEL fuel
+c5 GET tin
+c13 SET iron 594
+c6 INCR tin -2
+c12 INCR gold 66
+c3 GET tin
+c5 INCR iron -47
+c8 INCR salt -7
+c12 GET salt
+c13 INCR tin 7
+c9 GET iron
+c17 INCR fuel -16
+c16 INCR salt -3
+c14 INCR tin 46
+c15 INCR gas 96
+c12 INCR salt -28
+c3 INCR ore 96
+c17 GET fuel
+c8 GET ice
+c9 INCR iron 70
+c1 INCR tin 25
+c3 INCR iron -8
+c14 GET ore
+c12 INCR tin -15
+c11 GET gold
+c14 INCR ice -50
+c5 GET ore
+c9 INCR ore 3
+c12 GET ice
+c12 INCR ore 87
+c4 GET gold
+c10 INCR gold 66
+c7 GET ore
+c20 GET fuel
+c4 INCR gas 12
+c8 INCR salt 30
+c14 INCR gold -33
+c2 INCR salt -15
+c6 INCR gas 71
+c10 SET gas 584
+c13 INCR iron 53
+c12 INCR ore -8
+c9 SET ore 258
+c4 INCR iron 78
+c9 GET fuel
+c10 INCR gas 50
+c12 SET tin 169
+c9 GET gold
+c6 DEL fuel
+c3 SET iron 113
+c17 GET gold
+c15 INCR ore 70
+c17 GET gas
+c19 INCR iron 69
+c14 SET ore 771
+c15 INCR gold 38
+c16 INCR tin 2
+c1 INCR ore 100
+c10 INCR gold -45
+c17 INCR gas -24
+c9 INCR iron -3
+c17 INCR gold -33
+c20 GET gold
+c5 INCR fuel 51
+c8 INCR salt -39
+c6 INCR gas 31
+c4 INCR gold 83
+c10 GET salt
+c9 SET iron 987
+c16 INCR tin 34
+c11 INCR gold 76
+c4 GET gas
+c18 INCR gas -6
+c7 INCR iron 14
+c7 SET ore 925
+c16 INCR tin -15
+c13 DEL gas
+c7 INCR fuel -39
+c10 DEL gas
+c18 DEL salt
+c15 INCR ore 90
+c9 INCR gas 19
+c4 INCR ice 99
+c11 DEL ice
+c1 SET tin 740
+c4 INCR gold 7
+c17 SET ore 990
+c17 DEL tin
+c4 DEL salt
+c20 GET iron
+c20 INCR iron 14
+c7 GET gas
+c18 INCR iron 45
+c1 GET fuel
+c10 SET ice 193
+c5 GET salt
+c14 INCR salt 46
+c14 SET ore 567
+c8 INCR gold -17
+c12 INCR tin 58
+c11 SET ore 86
+c10 INCR ice -9
+c6 SET gas 552
+c18 INCR tin 88
+c18 INCR tin 58
+c13 GET iron
+c4 INCR gold 41
+c19 GET gold
+c11 INCR gas 22
+c18 SET gas 162
+c13 INCR fuel -45
+c11 INCR salt 70
+c14 GET iron
+c8 INCR iron 57
+c18 INCR ore 76
+c11 INCR tin -19
+c6 SET ice 937
+c18 GET gold
+c19 INCR ore -32
+c10 INCR iron -26
+c8 INCR gas -36
+c19 GET gas
+c5 GET salt
+c2 GET ice
+c11 GET ice
+c5 SET gas 505
+c1 INCR ice -17
+c7 INCR iron 20
+c7 INCR iron 32
+c6 INCR tin 42
+c11 INCR tin 1
+c9 SET fuel 246
+c19 INCR ice 0
+c16 INCR salt 77
+c3 GET gold
+c16 GET gold
+c5 INCR gas 90
+c9 INCR gas -34
+c2 INCR iron 39
+c8 SET ore 927
+c15 GET iron
+c17 INCR salt 64
+c12 GET tin
+c7 INCR salt -2
+c20 INCR gold 65
+c11 INCR ice -19
+c13 INCR tin -15
+c17 SET iron 117
+c10 INCR tin 46
+c10 INCR iron 7
+c18 GET ice
+c14 INCR fuel 19
+c11 SET salt 48
+c17 INCR gas 82
+c13 INCR gold 81
+c12 GET salt
+c18 SET iron 59
+c5 GET salt
+c3 GET iron
+c5 INCR gold -12
+c7 INCR iron 33
+c14 GET ice
+c9 INCR tin 89
+c9 GET gas
+c14 INCR gold 97
+c13 INCR iron -12
+c6 SET ice 96
+c13 INCR fuel 40
+c16 INCR tin -33
+c15 DEL ore
+c12 GET ice
+c14 INCR gas 9
+c10 GET gas
+c3 INCR salt -1
+c20 INCR iron 21
+c16 INCR salt 71
+c13 INCR iron -36
+c8 INCR ore 66
+c15 INCR salt -2
+c6 INCR ore 35
+c20 INCR iron 31
+c18 INCR ice 44
+c10 INCR ore -38
+c6 GET ore
+c3 INCR fuel 96
+c1 INCR tin 41
+c13 GET ore
+c10 INCR fuel -50
+c2 SET ice 281
+c2 INCR gas 6
+c6 SET ice 79
+c8 GET fuel
+c10 INCR salt -33
+c3 INCR gold 52
+c14 SET ore 53
+c10 SET ore 627
+c5 INCR salt -6
+c7 INCR iron 93
+c14 INCR tin -24
+c1 INCR ore -24
+c6 INCR fuel 66
+c9 INCR iron 71
+c8 GET gold
+c8 INCR gas 64
+c5 GET tin
+c1 INCR tin -12
+c10 INCR ice -17
+c2 SET ore 637
+c3 INCR fuel 90
+c12 GET iron
+c4 GET fuel
+c11 GET iron
+c17 INCR gold 21
+c18 GET ore
+c13 INCR iron 28
+c7 INCR tin 45
+c5 INCR fuel -20
+c9 GET fuel
+c5 GET fuel
+c15 SET salt 499
+c6 INCR ore 44
+c18 INCR salt -9
+c8 SET tin 997
+c18 INCR gas -34
+c3 INCR fuel -39
+c4 INCR iron -18
+c11 INCR iron 23
+c18 INCR tin 21
+c11 INCR tin -46
+c15 SET ore 230
+c18 INCR gold 73
+c13 GET ice
+c7 GET salt
+c6 INCR fuel 95
+c11 SET ore 365
+c17 INCR fuel 35
+c16 GET gas
+c18 SET fuel 836
+c12 GET ore
+c12 INCR salt 98
+c4 INCR gold 23
+c17 INCR ice -49
+c18 INCR ice -43
+c2 INCR iron -47
+c18 SET ore 406
+c4 INCR gas 78
+c20 SET tin 955
+c18 INCR gas 64
+c20 SET iron 802
+c8 GET fuel
+c7 INCR fuel 80
+c3 INCR gas -23
+c20 INCR gas 45
+c16 GET tin
+c10 DEL iron
+c8 SET ore 394
+c15 INCR ice -41
+c9 GET gas
+c7 INCR salt 64
+c14 INCR iron -47
+c18 SET iron 320
+c17 INCR salt 22
+c20 INCR ice 19
+c8 INCR tin 12
+c10 INCR gas 99
+c9 INCR salt 9
+c16 INCR gas 40
+c9 INCR gold -14
+c2 INCR tin -34
+c9 INCR gold 23
+c15 GET ice
+c18 INCR salt 45
+c14 GET salt
+c20 INCR tin 4
+c9 GET gold
+c19 GET ore
+c15 GET ice
+c16 SET fuel 311
+c19 INCR tin 2
+c1 INCR ice -11
+c12 GET ice
+c7 GET ice
+c7 SET gas 776
+c3 INCR gold 68
+c9 INCR fuel -43
+c14 INCR fuel -36
+c6 INCR ice -45
+c3 INCR fuel -2
+c1 INCR ice 52
+c9 INCR salt 21
+c10 INCR tin -47
+c12 GET tin
+c14 INCR ice -10
+c18 INCR fuel 28
+c18 SET tin 896
+c1 INCR tin 91
+c16 GET fuel
+c6 INCR tin 27
+c1 GET gas
+c4 GET salt
+c8 GET salt
+c9 GET gold
+c13 INCR gold 27
+c5 INCR gold 24
+c6 GET iron
+c14 INCR tin 29
+c10 INCR fuel 66
+c20 INCR iron 46
+c17 DEL ice
+c12 INCR gas -30
+c5 INCR tin 68
+c11 INCR ore 25
+c13 GET fuel
+c11 GET gas
+c12 INCR tin -39
+c16 GET gold
+c12 DEL fuel
+c14 GET ice
+c2 GET ice
+c2 INCR ore 4
+c16 SET ice 818
+c19 INCR gold -5
+c18 GET salt
+c20 INCR gas 73
+c15 INCR ice 85
+c3 INCR tin 94
+c13 INCR ice 45
+c15 INCR tin 65
+c5 GET fuel
+c15 GET fuel
+c14 INCR gas 57
+c6 SET salt 357
+c18 SET tin 748
+c19 GET ore
+c10 GET salt
+c17 INCR gold -44

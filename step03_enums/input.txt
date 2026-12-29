@@ -1,0 +1,93 @@
+push 0
+swap
+dup
+jz 14
+swap
+over
+dup
+mul
+add
+swap
+push 1
+sub
+jmp 2
+halt
+pop
+halt
+
+push 1
+swap
+dup
+jz 12
+swap
+over
+mul
+swap
+push 1
+sub
+jmp 2
+halt
+pop
+halt
+
+push 1
+pop
+jmp 0
+
+dup
+mul
+push 7
+sub
+push -3
+mul
+halt
+
+push 4
+add
+add
+halt
+
+dup
+push 10
+sub
+jz 5
+jmp 0
+push 1234
+add
+
+push 0
+swap
+dup
+jz 10
+push 2
+sub
+swap
+push 5
+add
+jmp 1
+pop
+halt
+
+pop
+pop
+push 1
+halt
+
+dup
+jz 6
+push 1
+add
+jmp 0
+halt
+halt
+
+push 3
+over
+over
+sub
+mul
+sub
+halt
+
+swap
+halt

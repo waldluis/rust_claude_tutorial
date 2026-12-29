@@ -1,0 +1,650 @@
+bays 9
+load 0 jute0 291
+load 0 zinc1 320
+load 1 zinc2 279
+load 0 sand3 378
+load 1 iron4 560
+load 5 zinc5 786
+load 8 jute6 133
+load 5 salt7 806
+load 1 wool8 827
+load 6 lime9 940
+load 2 sand10 870
+load 1 wool11 82
+load 3 lead12 474
+load 7 rice13 241
+load 5 pine14 850
+load 8 wine15 23
+load 5 wine16 335
+load 3 rope17 804
+load 1 zinc18 81
+load 8 wine19 138
+load 7 corn20 94
+load 6 pine21 931
+load 0 silk22 398
+load 8 wine23 482
+load 1 lead24 183
+load 6 lead25 710
+load 5 rope26 696
+load 8 lead27 867
+load 5 teak28 17
+load 7 silk29 339
+load 4 sand30 954
+load 5 salt31 765
+load 7 pine32 587
+rename 1 wool33
+move 3 6 0
+load 5 oats35 102
+load 3 pine36 877
+swap 0 2
+load 6 clay38 947
+load 6 salt39 794
+move 1 6 4
+load 0 malt41 765
+load 0 malt42 75
+move 3 7 2
+move 5 8 4
+move 2 3 8
+move 1 8 7
+move 1 8 3
+load 5 salt48 277
+swap 4 2
+load 1 rope50 151
+move 7 1 3
+move 1 0 5
+swap 1 0
+move 1 6 7
+move 4 3 4
+move 13 4 2
+load 5 teak59 437
+load 2 lime60 374
+move 1 4 5
+move 5 3 4
+move 7 2 1
+load 1 rope64 605
+load 7 coal65 793
+move 3 4 7
+load 4 iron67 886
+move 5 2 0
+load 5 pine70 582
+move 1 1 7
+rename 7 silk72
+load 6 rope73 318
+move 3 4 5
+load 2 oats75 514
+rename 7 rice76
+move 5 2 6
+rename 0 lime78
+load 8 lime79 262
+move 1 5 6
+load 0 wool81 871
+move 4 2 8
+move 8 1 5
+move 22 5 6
+move 3 8 4
+move 1 2 7
+move 8 7 0
+move 2 8 2
+move 2 2 3
+move 1 7 6
+move 1 3 5
+move 1 3 1
+move 1 0 6
+move 1 1 0
+move 1 4 5
+load 6 rope103 65
+load 3 clay104 749
+move 1 3 1
+rename 4 rice106
+load 7 sand108 934
+move 2 1 5
+load 3 jute110 969
+rename 0 clay112
+load 0 zinc113 188
+load 5 iron114 135
+move 1 7 8
+rename 0 pine116
+rename 5 jute118
+load 4 teak120 54
+swap 7 8
+swap 5 3
+load 4 hemp124 172
+load 4 silk125 507
+load 8 zinc126 700
+rename 4 jute128
+move 1 7 5
+rename 0 iron131
+move 1 8 4
+swap 6 4
+move 4 6 4
+move 1 6 3
+load 2 rice138 832
+move 32 4 0
+move 4 3 8
+load 5 wool142 634
+move 1 6 8
+move 2 8 6
+load 1 zinc145 881
+load 6 teak146 744
+load 0 salt147 49
+move 1 2 3
+move 1 6 0
+move 1 1 3
+move 1 8 0
+move 1 6 3
+move 4 3 7
+move 2 3 8
+swap 7 0
+move 1 4 3
+move 4 7 1
+move 2 0 2
+load 5 lime162 61
+move 2 8 0
+rename 7 rice164
+load 1 zinc165 59
+swap 5 4
+move 1 3 5
+move 1 8 6
+load 4 rice170 451
+move 18 7 5
+load 2 lime172 818
+move 1 2 5
+move 2 6 1
+move 7 5 7
+move 1 8 4
+load 8 lead177 304
+move 3 1 2
+rename 2 corn180
+load 0 oats181 865
+move 13 7 3
+move 6 4 5
+load 7 rope184 637
+move 4 3 4
+load 4 lime186 511
+load 6 silk187 846
+move 1 4 5
+move 2 4 6
+move 5 3 6
+rename 7 sand191
+move 1 8 5
+move 4 1 8
+move 1 4 3
+move 4 2 1
+load 3 wine196 165
+move 19 5 0
+move 1 8 4
+load 0 rope199 483
+rename 0 salt200
+move 4 5 2
+load 2 pine202 773
+rename 4 pine203
+move 5 3 1
+move 3 0 5
+move 1 5 0
+move 2 5 1
+load 3 teak208 728
+move 2 6 3
+move 4 3 7
+move 7 1 4
+move 4 2 3
+rename 0 wool213
+move 3 6 5
+swap 4 6
+move 6 6 1
+swap 5 3
+load 6 hemp218 486
+move 4 1 0
+swap 6 3
+move 1 4 0
+load 6 lead222 266
+move 2 6 7
+move 2 3 6
+load 2 hemp225 823
+move 22 7 2
+move 3 5 1
+load 7 malt228 980
+move 1 3 6
+move 4 6 8
+load 1 jute231 555
+move 1 4 6
+move 1 5 7
+swap 5 0
+move 1 3 1
+move 3 7 3
+move 2 3 8
+move 19 2 0
+load 1 coal240 582
+load 6 jute241 957
+move 3 7 8
+move 1 0 4
+swap 2 0
+swap 5 3
+load 1 salt246 281
+load 7 wine247 856
+move 1 8 1
+move 8 2 3
+load 3 jute250 270
+swap 8 1
+load 5 malt252 354
+move 1 1 7
+load 5 rice254 399
+swap 7 3
+move 1 6 7
+move 7 1 5
+load 3 wine258 894
+move 2 8 4
+move 2 4 7
+rename 6 rice261
+move 1 4 0
+rename 5 salt263
+move 24 7 2
+move 1 5 6
+load 2 teak266 183
+move 4 5 1
+move 3 1 7
+swap 2 4
+move 3 6 2
+load 0 clay271 129
+move 11 4 3
+load 8 coal273 432
+swap 2 6
+move 3 5 7
+move 1 2 3
+move 2 5 7
+load 3 clay279 185
+rename 4 zinc282
+rename 3 salt283
+swap 1 2
+move 2 8 1
+rename 1 malt286
+rename 3 oats287
+load 5 rice288 579
+swap 1 7
+move 3 1 5
+move 4 5 0
+load 2 clay292 186
+move 2 7 0
+move 3 6 5
+load 6 wine296 340
+load 5 teak297 385
+move 2 6 3
+load 5 wine300 820
+load 6 malt301 551
+move 12 0 5
+move 14 3 1
+move 4 2 8
+move 1 2 8
+swap 4 5
+load 1 lime307 245
+move 1 0 4
+move 1 6 7
+move 4 5 6
+load 8 jute311 302
+rename 8 clay312
+move 1 7 8
+load 0 lead314 590
+move 1 1 2
+swap 0 8
+swap 7 0
+load 7 salt318 801
+load 7 jute319 96
+load 7 jute320 643
+move 3 6 5
+load 8 lead322 752
+move 17 4 7
+move 1 2 8
+move 1 4 0
+move 1 6 5
+load 1 coal327 237
+move 1 3 4
+rename 4 rope329
+move 1 0 6
+move 2 7 3
+move 17 1 0
+move 6 5 0
+move 6 5 2
+load 2 teak335 404
+move 8 7 3
+rename 4 sand337
+move 3 8 6
+rename 3 teak339
+swap 7 1
+move 14 7 0
+move 9 5 1
+move 28 0 5
+load 8 salt344 307
+load 7 coal345 655
+load 2 lime346 818
+move 1 4 0
+move 16 3 2
+load 7 rope350 706
+load 4 zinc351 456
+move 1 8 6
+load 5 hemp353 85
+swap 0 1
+move 7 2 0
+swap 7 8
+load 2 iron358 827
+move 1 4 5
+rename 0 zinc360
+move 18 2 7
+move 37 0 4
+load 5 wine363 968
+move 1 8 7
+move 29 4 3
+swap 3 2
+move 4 7 8
+load 3 sand368 579
+move 7 0 4
+load 8 zinc370 370
+move 8 8 7
+load 8 iron373 445
+move 4 4 7
+load 5 pine375 620
+move 30 5 0
+move 1 3 5
+swap 6 1
+rename 2 corn379
+load 7 clay380 382
+move 22 7 0
+load 6 lime382 473
+load 7 lead383 135
+move 1 6 3
+rename 4 iron385
+move 7 6 0
+move 4 8 3
+move 4 4 5
+rename 6 oats389
+load 1 teak390 379
+load 2 clay391 930
+move 5 4 8
+move 30 2 5
+move 36 5 4
+load 7 zinc395 767
+load 4 oats397 212
+move 3 6 0
+move 3 8 1
+move 25 4 7
+load 1 sand401 830
+move 10 4 8
+load 8 lime404 766
+move 3 4 3
+move 4 1 8
+move 7 3 4
+move 2 7 0
+load 2 oats409 602
+load 0 wine410 729
+load 5 silk411 335
+rename 1 lime412
+swap 6 5
+swap 0 1
+load 7 oats415 453
+load 1 teak416 659
+move 1 3 5
+move 1 5 6
+swap 3 8
+move 13 1 3
+move 8 3 0
+move 9 3 1
+load 1 iron424 329
+rename 1 silk425
+move 6 1 0
+move 1 2 6
+load 3 corn429 515
+load 1 teak430 704
+swap 3 5
+move 11 1 7
+move 12 5 2
+move 15 0 3
+move 8 4 8
+rename 3 rope436
+load 3 hemp438 521
+move 35 7 3
+move 1 2 3
+move 6 7 2
+load 3 oats443 575
+load 4 corn444 989
+move 2 7 6
+swap 4 3
+load 4 teak447 521
+move 24 1 3
+move 3 0 4
+move 20 4 0
+move 8 8 7
+move 2 5 6
+load 5 jute455 137
+move 1 5 4
+load 2 salt457 911
+swap 0 8
+load 2 coal459 171
+move 5 8 5
+move 22 1 6
+load 2 coal462 587
+move 1 1 0
+rename 2 malt464
+load 1 corn465 60
+rename 2 pine466
+load 7 iron467 669
+move 12 2 8
+move 16 4 6
+swap 3 5
+rename 2 rice471
+load 6 rice472 536
+move 1 0 8
+rename 4 hemp474
+load 8 teak475 198
+move 3 3 2
+swap 7 0
+load 7 jute480 231
+move 13 8 4
+move 2 3 6
+move 1 0 6
+move 7 2 6
+move 1 1 7
+move 8 8 1
+load 6 clay487 203
+move 3 0 1
+swap 2 4
+move 12 2 5
+move 5 8 6
+move 4 8 3
+rename 4 wine493
+load 8 hemp494 954
+swap 6 4
+load 7 pine496 336
+swap 0 4
+load 6 zinc498 39
+load 7 zinc499 410
+load 8 salt500 543
+load 3 pine501 250
+move 21 2 0
+move 3 7 2
+move 3 6 2
+load 1 wine505 338
+move 1 1 0
+move 1 7 3
+load 1 clay508 862
+load 7 wool509 591
+move 3 1 5
+move 6 3 0
+rename 4 lime512
+rename 8 zinc513
+load 4 jute514 889
+rename 1 rice516
+load 3 teak517 423
+move 1 7 6
+load 7 salt519 733
+move 8 2 4
+move 2 6 8
+move 1 1 2
+move 11 4 0
+move 83 0 3
+load 1 silk525 314
+load 1 zinc526 957
+swap 8 4
+load 6 zinc528 661
+move 3 1 2
+move 22 0 5
+rename 3 rice531
+move 5 4 6
+move 2 8 5
+move 2 6 2
+load 0 corn535 844
+move 74 3 4
+move 48 5 6
+load 1 sand538 606
+load 5 coal539 593
+rename 1 coal540
+load 5 pine541 714
+swap 5 8
+load 1 malt543 556
+move 1 7 8
+move 8 1 2
+load 8 jute546 626
+swap 4 1
+move 2 5 7
+swap 8 1
+load 7 zinc550 905
+load 1 lime551 469
+move 1 7 1
+rename 7 clay553
+move 22 8 6
+move 7 3 1
+move 17 8 3
+move 17 6 2
+load 5 salt559 675
+move 1 4 6
+move 17 3 1
+load 3 malt562 488
+move 1 0 7
+rename 2 coal564
+move 2 7 2
+move 33 6 2
+rename 8 lead567
+move 34 8 6
+load 0 iron569 227
+load 4 jute570 959
+load 5 salt571 570
+load 2 clay572 779
+move 36 6 7
+move 1 0 5
+swap 5 4
+move 14 1 8
+swap 1 3
+move 25 2 1
+move 4 7 3
+move 9 6 0
+move 22 7 4
+move 9 6 2
+move 10 7 0
+move 2 6 5
+load 4 zinc585 652
+move 1 1 5
+move 9 4 1
+move 28 2 7
+move 18 1 7
+move 1 7 3
+move 7 2 7
+move 3 0 6
+load 5 lead593 511
+load 3 teak594 816
+move 32 3 0
+swap 0 1
+move 3 4 3
+move 53 7 2
+swap 5 3
+load 8 oats600 681
+load 2 zinc601 134
+load 3 wine602 237
+swap 4 1
+move 59 2 3
+swap 1 8
+move 1 6 4
+rename 5 wine607
+move 9 5 0
+load 6 zinc609 590
+move 38 4 1
+move 15 3 7
+load 3 wool613 243
+move 8 2 5
+load 3 oats615 950
+load 2 silk616 172
+load 5 teak617 883
+load 0 clay618 532
+rename 2 lead619
+move 3 4 7
+move 8 7 4
+move 6 4 7
+load 5 silk623 558
+load 7 lime624 699
+load 3 malt625 282
+move 5 7 0
+move 4 2 3
+load 2 lime628 716
+load 6 rope629 285
+move 10 7 6
+load 5 rice631 195
+move 10 4 6
+move 3 5 8
+load 7 malt635 876
+move 22 1 7
+load 3 lead638 284
+move 25 1 4
+move 1 2 5
+move 2 1 5
+move 11 0 5
+load 4 clay643 742
+move 8 5 8
+move 25 7 1
+load 2 teak647 504
+load 4 corn648 240
+rename 3 salt649
+load 6 corn650 748
+load 8 oats651 426
+move 8 6 5
+load 8 pine653 22
+move 15 0 7
+move 36 3 6
+load 7 malt656 317
+rename 0 silk657
+swap 5 1
+rename 0 hemp659
+move 16 1 7
+load 5 lead661 863
+swap 8 4
+swap 6 7
+move 3 0 8
+load 4 wool665 242
+move 17 6 7
+load 3 salt667 4
+rename 7 oats668
+move 15 3 4
+move 5 0 7
+move 17 4 2
+load 0 corn672 339
+move 3 5 1
+move 4 1 4
+move 1 1 3
+move 22 4 1
+swap 7 5
+load 4 zinc678 941
+move 8 4 2
+move 13 7 1
+move 2 2 3
+rename 1 corn682
+rename 6 rope683
+move 11 6 5
+rename 8 rope685
+load 8 salt686 289
+move 36 1 8
+swap 3 5
+move 24 2 5
+load 1 rope690 121
+load 6 teak691 614
+swap 5 7
+move 1 0 8
+load 0 corn694 115
+load 5 coal696 200
+move 1 5 8
+swap 8 7
+move 14 3 1

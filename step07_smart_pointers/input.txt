@@ -1,0 +1,600 @@
+add /usr/lib/bin/wool32.dat 8167
+add /opt/jute38.dat 6110
+add /opt/tmp/log/iron38.dat 2063
+add /var/src/log/src/rope3.dat 2802
+add /usr/bin/bin/iron15.dat 8032
+add /home/bin/lib/rope1.dat 2517
+add /home/lib/oats22.dat 8916
+add /usr/lib/pine24.dat 7280
+add /etc/oats19.dat 2386
+add /opt/lib/src/rope3.dat 4403
+add /etc/log/log/src/lead26.dat 5596
+add /opt/lib/bin/hemp5.dat 8404
+rm /home/lib/oats22.dat
+add /opt/src/lib/jute33.dat 8932
+add /usr/src/hemp15.dat 8098
+add /usr/bin/lib/log/salt5.dat 8212
+add /opt/log/tmp/log/lime9.dat 537
+add /opt/salt24.dat 5122
+add /opt/src/bin/tmp/oats21.dat 1554
+add /home/bin/lime34.dat 722
+add /var/log/hemp2.dat 895
+add /var/src/log/tmp/jute16.dat 8412
+rm /usr/bin/lib/log/salt5.dat
+add /etc/tmp/lib/coal14.dat 7770
+add /var/lime31.dat 8340
+rm /opt/salt24.dat
+add /etc/hemp2.dat 6659
+add /home/iron8.dat 3727
+add /home/lib/bin/salt20.dat 5404
+add /usr/tmp/wool37.dat 6785
+rm /var/src/log/tmp/jute16.dat
+add /usr/silk35.dat 1771
+add /var/jute30.dat 3451
+add /home/tmp/log/iron15.dat 6266
+add /usr/silk37.dat 1241
+rm /home/iron8.dat
+add /opt/log/bin/tmp/sand12.dat 4519
+rm /var/jute30.dat
+rm /home/bin/lib/rope1.dat
+add /opt/log/wool2.dat 4377
+add /opt/zinc33.dat 4782
+add /home/tmp/bin/salt12.dat 3962
+add /usr/src/log/src/rice39.dat 1826
+add /opt/src/lib/lib/sand26.dat 6380
+add /usr/tmp/bin/corn39.dat 522
+add /var/bin/bin/lime23.dat 6645
+add /usr/pine39.dat 7638
+add /opt/lib/malt21.dat 7685
+add /var/log/lib/tmp/salt29.dat 1009
+rm /var/lime31.dat
+add /usr/lib/src/log/silk26.dat 673
+add /opt/malt7.dat 5320
+add /opt/hemp17.dat 6808
+rm /opt/zinc33.dat
+add /etc/tmp/lib/clay30.dat 1792
+add /var/corn0.dat 347
+rm /usr/lib/pine24.dat
+add /var/coal20.dat 7783
+add /home/oats3.dat 4429
+rm /usr/src/hemp15.dat
+add /home/lib/src/tmp/salt2.dat 7022
+add /var/src/silk21.dat 5750
+add /opt/lib/tmp/tmp/hemp12.dat 447
+rm /opt/zinc33.dat
+add /var/src/clay28.dat 8307
+add /var/tmp/teak7.dat 1411
+add /etc/bin/tmp/bin/rope6.dat 7894
+add /opt/lib/wine24.dat 7275
+add /opt/tmp/coal30.dat 2487
+add /etc/sand0.dat 8176
+add /home/silk23.dat 3701
+add /usr/bin/lime19.dat 289
+add /home/tmp/salt19.dat 8075
+add /etc/tmp/pine33.dat 6503
+add /home/src/lib/tmp/rice39.dat 7104
+add /opt/src/corn0.dat 2335
+add /usr/bin/log/corn5.dat 117
+add /etc/bin/bin/log/rice15.dat 2976
+add /var/jute3.dat 3936
+rm /usr/lib/bin
+add /usr/wine16.dat 5425
+add /var/log/tmp/lib/corn8.dat 1756
+add /etc/src/lib/src/wine24.dat 2320
+add /home/tmp/pine39.dat 6938
+add /home/tmp/rice7.dat 6219
+add /usr/src/zinc38.dat 7466
+add /usr/log/bin/tmp/wool3.dat 2642
+add /var/bin/teak2.dat 6820
+add /home/log/rope1.dat 1095
+add /opt/lib/rope36.dat 1868
+add /etc/tmp/src/sand4.dat 6551
+add /etc/lib/src/lib/lime4.dat 8961
+add /usr/bin/bin/wine6.dat 346
+add /opt/wool23.dat 1843
+rm /etc/sand0.dat
+add /opt/tmp/lib/bin/pine36.dat 1842
+add /home/bin/tmp/bin/teak32.dat 3566
+add /opt/tmp/wool18.dat 1149
+rm /usr/src/hemp15.dat
+add /etc/log/sand27.dat 3561
+add /home/src/src/pine38.dat 5102
+add /var/rope24.dat 2330
+add /etc/src/lead38.dat 7563
+add /etc/src/rice23.dat 6537
+add /usr/lib/log/tmp/malt13.dat 6235
+add /usr/clay16.dat 1268
+add /usr/log/rope6.dat 4526
+add /var/log/tmp/oats9.dat 3232
+add /usr/bin/lib/bin/salt3.dat 6232
+add /var/lib/sand7.dat 8398
+add /var/src/salt18.dat 4518
+add /opt/tmp/jute15.dat 841
+add /usr/bin/log/log/silk6.dat 6427
+add /opt/lib/silk38.dat 729
+add /var/coal21.dat 5133
+add /etc/lib/zinc26.dat 2644
+add /usr/log/lib/rice17.dat 695
+add /etc/tmp/bin/teak8.dat 79
+add /usr/tmp/lime30.dat 4543
+add /etc/coal37.dat 5725
+add /usr/bin/sand29.dat 6204
+add /usr/tmp/oats30.dat 6476
+add /var/src/corn20.dat 2348
+add /opt/bin/src/silk5.dat 7612
+add /opt/bin/rice11.dat 8440
+add /etc/src/log/lib/salt13.dat 696
+add /home/zinc18.dat 62
+add /usr/src/bin/src/rope13.dat 1787
+add /opt/teak2.dat 116
+add /home/wool33.dat 7597
+add /opt/tmp/wool35.dat 1209
+add /opt/hemp3.dat 887
+rm /usr/lib/src/log/silk26.dat
+add /etc/lib/teak2.dat 6757
+add /etc/lib/tmp/tmp/clay19.dat 2432
+add /home/rope26.dat 8898
+add /home/log/bin/oats20.dat 6357
+add /var/tmp/log/malt27.dat 3876
+add /home/sand11.dat 6285
+add /home/src/silk36.dat 4738
+add /opt/bin/lib/salt6.dat 334
+rm /etc/log/log/src/lead26.dat
+add /etc/bin/hemp7.dat 7269
+add /home/silk21.dat 19
+add /opt/wine10.dat 1207
+add /etc/log/malt6.dat 1461
+add /var/iron21.dat 3986
+rm /home/src/src/pine38.dat
+add /usr/bin/lib/zinc5.dat 757
+add /usr/corn29.dat 820
+add /etc/src/tmp/hemp5.dat 6732
+add /etc/lib/wool22.dat 8122
+rm /var/tmp/teak7.dat
+add /etc/tmp/tmp/tmp/lime8.dat 5711
+add /opt/bin/salt24.dat 8535
+rm /etc/log/malt6.dat
+rm /opt/log/tmp/log/lime9.dat
+add /etc/tmp/teak3.dat 7273
+add /home/salt22.dat 2376
+add /var/src/log/bin/corn36.dat 5387
+add /var/teak26.dat 2273
+rm /opt/tmp/jute15.dat
+add /etc/iron2.dat 5626
+add /opt/src/src/malt9.dat 2922
+add /usr/tmp/coal35.dat 6529
+add /var/lib/tmp/wine26.dat 1745
+add /usr/lib/log/coal3.dat 5754
+add /usr/silk13.dat 1002
+add /home/lib/lib/lime14.dat 7987
+add /etc/tmp/oats17.dat 8700
+add /usr/lib/src/silk7.dat 3730
+add /var/lib/lib/corn2.dat 8372
+add /var/lib/src/tmp/zinc33.dat 6671
+add /home/lib/log/src/clay24.dat 6298
+add /opt/bin/tmp/wool29.dat 7981
+add /usr/tmp/src/log/wine31.dat 5644
+add /etc/sand29.dat 2896
+add /etc/rice19.dat 5452
+add /opt/tmp/tmp/malt38.dat 5039
+rm /home/silk23.dat
+add /var/bin/bin/rope1.dat 1963
+add /usr/bin/lime21.dat 2172
+add /var/lib/src/rice19.dat 7695
+rm /usr/tmp/oats30.dat
+rm /usr/bin/bin/iron15.dat
+add /var/log/log/log/silk20.dat 1354
+add /etc/log/hemp16.dat 7184
+add /home/tmp/src/rice28.dat 343
+add /var/lead21.dat 6850
+add /opt/lib/lib/bin/iron25.dat 7009
+add /home/bin/log/oats28.dat 5340
+add /var/pine18.dat 6744
+rm /opt/tmp/coal30.dat
+add /etc/log/oats15.dat 278
+rm /opt/log/tmp/log/lime9.dat
+add /var/bin/tmp/lib/malt25.dat 5965
+add /opt/tmp/tmp/bin/iron25.dat 2804
+add /usr/src/bin/tmp/clay37.dat 535
+add /var/sand15.dat 5449
+add /opt/log/hemp18.dat 6417
+add /opt/silk34.dat 3688
+add /var/clay39.dat 5759
+rm /usr/bin/lime21.dat
+add /opt/bin/tmp/lib/wool5.dat 874
+add /opt/lib/tmp/src/jute4.dat 3906
+add /home/lib/log/salt12.dat 6467
+rm /etc/log/sand27.dat
+add /opt/log/log/tmp/lime14.dat 197
+add /home/tmp/bin/log/wool19.dat 7223
+rm /etc/nothing/here
+add /usr/oats13.dat 6082
+add /opt/log/wine34.dat 7095
+add /opt/lime19.dat 8889
+add /home/bin/src/rope24.dat 2446
+rm /etc/nothing/here
+add /usr/lime10.dat 38
+add /usr/salt22.dat 6748
+add /usr/lib/bin/src/malt7.dat 5676
+add /home/tmp/hemp36.dat 892
+add /home/bin/lead17.dat 640
+add /opt/bin/lead9.dat 1174
+add /home/lead16.dat 6209
+add /home/clay22.dat 7749
+add /usr/src/src/malt25.dat 2034
+add /home/lib/lib/malt8.dat 5594
+add /etc/bin/oats3.dat 8128
+add /home/zinc6.dat 3403
+add /opt/tmp/sand2.dat 8757
+add /etc/tmp/lead29.dat 2817
+add /var/tmp/lib/teak15.dat 5057
+add /opt/hemp17.dat 3659
+add /var/log/lib/bin/corn13.dat 1336
+rm /usr/src/src/malt25.dat
+add /home/zinc36.dat 5616
+add /opt/coal16.dat 6278
+add /var/log/lib/hemp27.dat 6702
+add /var/tmp/lib/rice31.dat 4768
+add /usr/bin/clay36.dat 5483
+add /home/jute18.dat 7716
+add /var/salt34.dat 6561
+add /var/tmp/src/bin/malt36.dat 5349
+add /opt/log/src/src/rice31.dat 7698
+add /etc/bin/bin/pine37.dat 5480
+add /usr/log/src/log/oats36.dat 2172
+rm /etc/coal37.dat
+add /usr/bin/bin/zinc13.dat 7065
+add /etc/tmp/iron29.dat 1183
+add /opt/src/sand14.dat 4960
+add /etc/zinc16.dat 7133
+rm /etc/src/lead38.dat
+add /etc/oats39.dat 1486
+add /usr/log/lib/bin/sand8.dat 8945
+add /usr/tmp/teak14.dat 11
+add /usr/coal34.dat 3674
+add /usr/log/bin/bin/rope6.dat 6629
+add /var/bin/lib/clay5.dat 5051
+add /opt/lib/lib/clay13.dat 3557
+add /home/src/zinc0.dat 1629
+add /var/log/zinc36.dat 3279
+add /var/hemp5.dat 3418
+add /var/jute33.dat 2869
+rm /opt/hemp17.dat
+add /home/src/clay24.dat 658
+add /var/log/tmp/bin/wool30.dat 81
+add /home/log/pine8.dat 7880
+add /var/tmp/log/wool25.dat 4278
+add /var/log/src/lib/jute19.dat 4074
+rm /usr/bin/lib/zinc5.dat
+add /usr/lead34.dat 4549
+add /etc/coal20.dat 5553
+add /usr/lib/lead0.dat 7261
+add /var/log/sand19.dat 685
+add /usr/bin/lib/malt36.dat 8338
+add /opt/log/lib/sand21.dat 463
+add /var/wool38.dat 5448
+add /home/src/tmp/clay9.dat 3610
+add /home/hemp15.dat 3781
+add /usr/sand35.dat 6978
+add /opt/tmp/lime27.dat 5954
+add /opt/bin/lead4.dat 6899
+add /etc/bin/coal22.dat 3039
+add /opt/lib/src/tmp/coal4.dat 7439
+add /etc/log/rice9.dat 8211
+rm /home/zinc18.dat
+add /home/rope15.dat 615
+add /home/log/log/tmp/wool13.dat 806
+add /usr/log/lime29.dat 7438
+add /var/tmp/rice16.dat 7223
+add /opt/lead1.dat 8406
+add /opt/lib/log/pine25.dat 6170
+add /opt/src/src/tmp/jute5.dat 1996
+add /etc/lib/lib/jute31.dat 3579
+add /etc/pine34.dat 7619
+add /var/tmp/sand24.dat 3905
+add /var/rice21.dat 2222
+add /var/tmp/corn5.dat 596
+add /home/tmp/lib/silk2.dat 5417
+add /usr/sand39.dat 945
+add /home/src/src/lead3.dat 4408
+add /var/bin/malt34.dat 2624
+add /home/tmp/lib/src/lead17.dat 1153
+add /opt/lib/jute0.dat 6423
+add /usr/src/oats31.dat 139
+add /opt/rice11.dat 4025
+add /home/log/rope26.dat 6255
+add /var/lib/lib/lib/pine9.dat 1128
+add /etc/lead38.dat 4080
+rm /var/jute3.dat
+add /var/log/corn10.dat 2111
+add /opt/bin/log/src/wine35.dat 2764
+add /home/hemp32.dat 5011
+add /var/lib/lime14.dat 6522
+add /opt/lib/src/malt20.dat 8182
+add /opt/sand24.dat 6408
+add /etc/rope11.dat 2749
+add /opt/log/bin/lib/wool31.dat 1830
+add /usr/silk34.dat 3665
+add /home/lib/log/tmp/wine32.dat 8165
+rm /opt/bin/src/silk5.dat
+add /usr/src/bin/tmp/lime6.dat 2899
+add /var/log/log/bin/oats32.dat 8258
+add /home/lib/wool28.dat 495
+add /var/silk14.dat 4472
+rm /var/coal20.dat
+add /home/log/lib/wine20.dat 7841
+add /var/log/teak28.dat 2144
+add /home/rope22.dat 2352
+add /opt/iron31.dat 6305
+add /usr/log/src/pine3.dat 5147
+add /var/src/tmp/lime22.dat 3914
+add /usr/bin/lib/clay6.dat 8843
+add /opt/tmp/src/sand6.dat 1412
+add /opt/bin/rope3.dat 659
+add /etc/tmp/tmp/pine28.dat 2508
+add /var/src/tmp/clay7.dat 2329
+add /usr/tmp/bin/teak21.dat 8520
+add /home/log/lead19.dat 4451
+add /opt/lib/bin/teak38.dat 4347
+add /home/tmp/pine0.dat 3533
+rm /etc/nothing/here
+add /home/log/src/rope19.dat 8091
+add /home/tmp/tmp/clay8.dat 475
+add /var/tmp/src/src/rice16.dat 430
+add /var/bin/log/tmp/lead6.dat 4104
+add /var/clay15.dat 5678
+add /opt/sand3.dat 6923
+add /home/lib/silk30.dat 413
+rm /etc/zinc16.dat
+add /opt/src/tmp/tmp/lime34.dat 5590
+add /home/lib/tmp/corn9.dat 3094
+add /usr/coal37.dat 6978
+add /usr/wool28.dat 6287
+add /home/log/corn25.dat 1657
+add /home/lib/src/hemp35.dat 4136
+add /opt/lib/rope34.dat 5272
+add /home/jute12.dat 5114
+add /var/tmp/oats15.dat 6553
+add /opt/src/tmp/lib/malt6.dat 3983
+add /var/lib/tmp/bin/corn10.dat 3886
+rm /home/src/zinc0.dat
+add /var/bin/tmp/jute19.dat 1690
+add /var/coal7.dat 7040
+add /var/tmp/bin/lib/silk26.dat 4478
+add /var/log/src/lib/teak1.dat 2894
+add /home/src/tmp/src/zinc33.dat 7789
+add /opt/tmp/wine8.dat 5670
+rm /home/tmp/rice7.dat
+add /etc/tmp/lib/src/hemp7.dat 8443
+add /etc/bin/bin/rice28.dat 3036
+add /home/tmp/bin/tmp/coal25.dat 6792
+add /var/lib/bin/lib/zinc31.dat 1191
+add /opt/tmp/iron18.dat 4594
+add /home/src/lib/malt38.dat 2204
+rm /etc/tmp/tmp
+add /etc/rope26.dat 6731
+add /home/rice27.dat 1815
+add /home/lib/src/tmp/teak26.dat 6272
+add /usr/wine8.dat 8498
+add /usr/bin/bin/src/sand19.dat 205
+add /etc/bin/bin/sand25.dat 4053
+add /etc/bin/lib/wine15.dat 7121
+add /var/log/teak6.dat 7450
+add /opt/bin/lib/lead11.dat 7378
+add /etc/log/jute27.dat 5444
+add /opt/lib/tmp/src/lead15.dat 4832
+add /etc/tmp/lib/src/rice17.dat 7990
+add /var/lib/log/src/rice9.dat 8930
+add /usr/log/bin/lead22.dat 3901
+add /opt/lib/sand10.dat 6812
+add /opt/log/wool15.dat 4649
+add /home/bin/iron17.dat 2200
+add /home/bin/tmp/lead1.dat 7455
+add /usr/log/lib/hemp1.dat 7523
+add /var/tmp/corn17.dat 4668
+add /etc/bin/sand10.dat 3435
+add /var/silk32.dat 8731
+add /etc/tmp/bin/wine20.dat 4585
+add /home/lib/jute31.dat 4026
+add /var/bin/lib/lime18.dat 6002
+add /var/log/tmp/lime32.dat 1265
+rm /etc/nothing/here
+add /opt/tmp/src/lib/hemp10.dat 4066
+rm /var/tmp/corn17.dat
+add /var/jute31.dat 1847
+add /var/log/src/coal7.dat 6227
+add /usr/log/src/tmp/clay26.dat 4174
+add /opt/log/lib/lib/rice5.dat 5659
+add /opt/log/log/malt5.dat 1239
+add /opt/src/lib/salt38.dat 8734
+add /opt/clay2.dat 2262
+add /etc/log/src/zinc36.dat 2953
+rm /var/salt34.dat
+add /usr/bin/src/tmp/wine15.dat 1225
+rm /var/lib/tmp/bin
+add /usr/bin/tmp/src/sand26.dat 1936
+rm /etc/nothing/here
+add /etc/src/log/sand19.dat 5676
+add /usr/lib/oats22.dat 7297
+add /opt/bin/bin/bin/zinc10.dat 3604
+add /etc/malt34.dat 3149
+rm /opt/tmp/wool35.dat
+rm /home/clay22.dat
+add /etc/tmp/tmp/src/lime24.dat 5925
+add /usr/log/src/lib/rope20.dat 2877
+add /var/src/log/silk8.dat 715
+add /home/lib/bin/src/lime21.dat 6588
+add /home/tmp/tmp/tmp/corn25.dat 4530
+add /usr/lib/teak29.dat 5544
+rm /home/log/corn25.dat
+add /home/rice26.dat 707
+add /usr/src/log/lime39.dat 7682
+rm /home/tmp/bin
+add /opt/src/tmp/src/silk24.dat 8919
+add /etc/lib/bin/log/teak3.dat 7274
+add /home/bin/bin/pine4.dat 7094
+add /opt/bin/tmp/salt39.dat 4146
+add /var/tmp/pine35.dat 4571
+add /usr/oats36.dat 2680
+rm /etc/bin/bin
+rm /home/tmp/hemp36.dat
+add /etc/tmp/src/silk26.dat 2770
+add /opt/lib/bin/src/rope23.dat 1739
+rm /etc/log/src
+add /usr/rice13.dat 5427
+add /home/log/bin/corn3.dat 50
+add /home/tmp/hemp21.dat 7152
+rm /etc/nothing/here
+add /opt/teak25.dat 2317
+add /home/bin/log/malt1.dat 2197
+add /etc/coal16.dat 1747
+add /usr/tmp/lib/lib/rope20.dat 2248
+add /var/jute10.dat 6088
+add /home/wine28.dat 8749
+rm /usr/tmp/oats30.dat
+add /var/teak11.dat 8163
+rm /usr/bin/lib/bin/salt3.dat
+add /etc/log/lib/teak25.dat 4648
+add /var/tmp/log/wine5.dat 6895
+rm /usr/log/bin/lead22.dat
+add /home/bin/src/bin/clay33.dat 7292
+add /usr/tmp/lime20.dat 129
+add /var/tmp/lib/pine33.dat 6549
+rm /usr/bin/bin/wine6.dat
+add /opt/lib/lib/log/zinc31.dat 319
+add /home/bin/log/hemp23.dat 480
+add /home/bin/bin/oats21.dat 6411
+add /var/tmp/src/bin/rice13.dat 2325
+add /etc/bin/log/pine4.dat 3350
+rm /var/log/zinc36.dat
+add /usr/src/lib/teak12.dat 3547
+rm /usr/bin/bin
+add /home/src/log/wine35.dat 5751
+add /home/clay28.dat 2526
+add /etc/lib/src/lib/rice7.dat 3732
+add /home/bin/bin/silk13.dat 7001
+add /opt/lib/silk5.dat 7980
+add /home/coal32.dat 1421
+add /etc/lib/coal9.dat 8613
+add /etc/jute30.dat 1474
+add /etc/src/lime31.dat 5190
+add /home/sand9.dat 5442
+add /etc/log/bin/tmp/sand8.dat 2362
+add /var/bin/bin/bin/rope0.dat 8927
+add /etc/lib/wool27.dat 4249
+add /etc/lib/lib/rice32.dat 8647
+add /opt/lib/tmp/lib/jute20.dat 6205
+add /var/bin/log/log/oats22.dat 2490
+add /opt/log/bin/log/teak4.dat 3579
+add /opt/hemp10.dat 904
+add /usr/lib/src/wool21.dat 2314
+add /opt/bin/lib/tmp/wine25.dat 7926
+rm /home/bin/tmp/bin/teak32.dat
+add /etc/bin/src/zinc31.dat 6073
+add /opt/teak26.dat 6338
+add /usr/tmp/coal16.dat 3369
+rm /var/tmp/src
+add /home/sand13.dat 2792
+add /etc/malt13.dat 5278
+rm /var/jute31.dat
+add /var/sand38.dat 1185
+add /home/rope15.dat 3694
+add /usr/bin/lib/rope15.dat 2862
+add /home/bin/rope2.dat 6767
+rm /home/bin/bin/silk13.dat
+add /etc/src/jute6.dat 2215
+add /var/zinc36.dat 2843
+rm /opt/salt24.dat
+add /etc/wool32.dat 7437
+add /home/lib/log/log/clay7.dat 8077
+add /etc/bin/lib/teak11.dat 7585
+add /opt/src/tmp/log/teak39.dat 4119
+add /var/log/tmp/bin/lime12.dat 1830
+add /opt/tmp/src/salt21.dat 4709
+add /etc/bin/corn39.dat 6831
+rm /opt/log/log
+add /etc/tmp/iron39.dat 7130
+add /usr/log/iron0.dat 3146
+add /usr/lime3.dat 716
+add /var/bin/coal24.dat 8791
+add /usr/tmp/salt24.dat 4549
+add /usr/src/src/bin/salt24.dat 4840
+add /etc/jute28.dat 4484
+add /opt/tmp/wine13.dat 6997
+add /usr/bin/tmp/lib/wine13.dat 471
+add /etc/silk13.dat 444
+add /usr/bin/silk38.dat 647
+add /usr/lib/log/src/corn35.dat 6218
+add /var/bin/log/log/sand36.dat 4771
+add /etc/bin/bin/tmp/rice32.dat 8261
+add /opt/tmp/salt24.dat 6496
+add /usr/log/bin/tmp/corn19.dat 1883
+rm /var/bin/malt34.dat
+add /home/log/bin/salt22.dat 4672
+add /usr/rope30.dat 3935
+add /etc/log/wine28.dat 6009
+add /etc/bin/src/coal32.dat 8778
+add /etc/rice21.dat 1920
+rm /opt/lib/jute0.dat
+add /etc/wool29.dat 3710
+add /home/log/tmp/log/wine3.dat 6070
+add /var/bin/corn11.dat 5886
+add /var/src/src/malt26.dat 5029
+add /home/log/bin/pine33.dat 3495
+add /etc/bin/log/log/pine19.dat 1749
+add /home/lib/wine37.dat 8121
+add /usr/src/lib/lead27.dat 3093
+add /opt/tmp/oats29.dat 2900
+add /opt/src/log/rope25.dat 3534
+add /var/lib/lead6.dat 5214
+add /etc/bin/silk15.dat 176
+rm /opt/src/tmp
+add /opt/bin/src/lead13.dat 6541
+add /etc/bin/pine1.dat 5747
+add /var/log/src/log/hemp3.dat 8865
+add /var/rice14.dat 2394
+add /usr/clay13.dat 2132
+add /usr/bin/src/lib/wine34.dat 3828
+add /var/lib/tmp/tmp/lead14.dat 3068
+add /home/bin/bin/coal10.dat 4058
+rm /opt/lib/malt21.dat
+rm /var/log/src/lib
+add /etc/log/tmp/log/pine0.dat 7924
+add /etc/lib/oats1.dat 4517
+add /home/bin/jute36.dat 8836
+add /usr/bin/rope39.dat 3835
+rm /home/lib/bin/salt20.dat
+add /usr/src/tmp/corn0.dat 2617
+add /var/log/tmp/zinc35.dat 6107
+add /usr/lib/bin/bin/hemp35.dat 2999
+add /etc/silk10.dat 1786
+add /opt/sand34.dat 3346
+add /var/silk17.dat 3350
+add /home/log/log/tmp/teak20.dat 3895
+add /etc/tmp/src/bin/salt29.dat 7958
+add /opt/lib/lib/bin/teak19.dat 5401
+add /opt/src/bin/sand4.dat 2243
+add /var/bin/src/wool23.dat 4844
+add /usr/src/salt25.dat 4888
+add /home/log/wool29.dat 7990
+add /usr/bin/src/jute2.dat 4298
+rm /usr/tmp/src/log/wine31.dat
+add /opt/lib/log/coal18.dat 1690
+add /opt/lib/bin/lead14.dat 1521
+add /home/tmp/tmp/src/rope18.dat 673
+add /home/teak14.dat 2035
+add /var/lib/tmp/bin/wool19.dat 6716
+add /usr/lib/sand39.dat 751
+rm /var/tmp/lib/teak15.dat
+add /var/lib/lib/rice2.dat 6975
+add /usr/bin/hemp15.dat 2916
+add /opt/silk19.dat 7341
+add /opt/src/lib/oats29.dat 2644
+add /home/pine16.dat 5447
+add /opt/silk25.dat 8102
+add /usr/bin/wool19.dat 791
+add /var/tmp/bin/lib/malt30.dat 1829
+add /etc/tmp/bin/hemp31.dat 7670
+add /opt/rice29.dat 7834
+add /var/lib/sand25.dat 553
+add /home/lib/log/src/wool5.dat 1018
